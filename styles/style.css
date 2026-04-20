@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Lilita+One&display=swap');
+
+
+/* root variavies com cores para estilisar o site*/
+:root{ 
+        /* variaveis para cores*/
+    --cor-principal:white;
+    --cor-secundaria: #235F95;
+    --cor-terciaria: #DAA520;
+    --cor-hover: #FFFDD0;
+
+        /* variaveis para fontes */
+    --fonte-primaria: "Bungee", sans-serif;
+    --fonte-secundaria: "Lilita One", sans-serif;
+    
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    box-sizing: border-box;
+    background-color: var(--cor-principal);
+    color: var(--cor-secundaria)
+    
+}
+
+.cabecalho{
+    padding: 2% 0%  0% 15%;
+
+}
+
+.cabecalho__menu{
+    display: flex;
+    gap: 80px;
+    
+}
+
+
+.cabecalho__menu__links{
+    font-family: var(--fonte-primaria);
+    font-size: 1.62rem;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.destaque-descricao {
+    color:var(--cor-terciaria);
+    font-weight: 400;
+}
+
+.conteudo {
+    padding: 5% 15%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 82px;
+}
+
+.titulo-destaque {
+    color: var(--cor-terciaria);
+
+}
+
+.conteudo__apresentado{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.conteudo__titulo {
+    font-size: 1.68rem;
+    font-family: var(--fonte-primaria);
+    font-weight: 400;
+    font-style: normal;
+
+}    
+
+.descricao__texto {
+
+    font-size: 1.25rem;
+    font-family: var(--fonte-secundaria);
+    font-weight: 400;
+    font-style: normal;
+}
+
+.apresentacao__links_sub  {
+    font-size: 1rem;
+    font-family: var(--fonte-primaria);
+    font-weight: 400;
+    font-style: normal;
+    
+
+} 
+
+.apresentacao__links {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.botao__links {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    font-family: var(--fonte-secundaria);
+    font-size: 1.25rem;
+    font-weight: 200;
+    text-align: center;
+    background-color: var(--cor-principal);
+    border: 2px solid;
+    width: 30%;
+    height: 20px;
+    border-radius: 8px;
+    padding: 20px;
+    text-decoration: none;
+    color: var(--cor-secundaria);
+    
+}
+
+.botao__links:hover {
+    background-color: var(--cor-hover);
+
+}
+
+.logo__apresentado {
+    width: 50%;
+
+}
+
+.rodape{
+    display: flex;
+    justify-content: center;
+    border: 2px solid;
+    font-family: var(--fonte-secundaria);
+    color: var(--cor-secundaria);
+    background-color: var(--cor-principal);
+    padding: 15px;
+    font-weight: 200;
+    text-decoration: none;
+    width: 100%;
+}   
+
+@media (max-width:1550px ) {
+    .cabecalho{
+        padding: 4%;
+
+    }
+
+    .cabecalho__menu{
+        justify-content: center;
+    }
+
+    .conteudo {
+        flex-direction: column-reverse;
+        padding: 5%;
+    }
+
+    .conteudo__apresentado{
+        width: auto;
+    }
+}
